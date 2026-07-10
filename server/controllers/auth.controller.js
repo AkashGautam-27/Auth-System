@@ -2,12 +2,9 @@ import User from "../models/user.model.js";
 import bcrypt from "bcryptjs";
 import generateToken from "../config/token.js";
 
-
 export const home = async (req, res) => {
     res.status(200).json({ message: "Welcome to the authentication API" });
-}
-
-
+    }
 
 export const signUp = async (req, res) => {
     try {
@@ -48,9 +45,7 @@ export const signUp = async (req, res) => {
     } catch (error) {
         return res.status(500).json({ message: "Internal Server Error", error: error.message });
     }
-}
-
-
+    }
 
 export const login = async (req, res) => {
     try{

@@ -1,10 +1,18 @@
 import React from 'react'
+import { Route, Routes } from 'react-router-dom'
+import Home from './pages/Home'
+import Login from './pages/Login'
+import Register from './pages/Register'
+
+
 
 const App = () => {
   return (
-    <div>
-      <h1 className='text-3xl font-bold'>Hello</h1>
-    </div>
+   <Routes>
+    <Route path="/home" element={<Home />} />
+    <Route path="/login" element={<Login />} />
+    <Route path="/register" element={<Register />} />
+   </Routes>
   )
 }
 
