@@ -3,9 +3,9 @@ import React, { createContext } from 'react'
 
 export const dataContext = createContext()
 function UserContext({ children }) {
- const serverurl="http://localhost:8000"
+ const serverUrl="http://localhost:8000"
     const value={
-   serverurl
+   serverUrl
 }
 
     return (
